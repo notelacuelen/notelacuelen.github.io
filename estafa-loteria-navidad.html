@@ -67,8 +67,112 @@ p,li{overflow-wrap:break-word}
 footer{color:var(--suave);font-size:16px;margin-top:40px;border-top:1px solid var(--borde);padding-top:18px}
 footer a{color:var(--suave)}
 .pie{display:flex;flex-wrap:wrap;gap:0 18px;margin:8px 0 12px}.pie a{display:inline-flex;align-items:center;min-height:44px;color:var(--texto)}
-@media print{.menu,.cab .letra,.suscribe{display:none}body{padding:0}}</style><script>try{if(localStorage.getItem("letra")==="1")document.documentElement.classList.add("grande")}catch(e){}</script><script data-goatcounter="https://notelacuelen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Estafas con la Lotería de Navidad: cómo evitarlas", "description": "Cómo reconocer falsas alertas de premios, comprar un décimo con seguridad y comprobar dónde se cobra y cómo tributa un premio de Navidad.", "inLanguage": "es-ES", "mainEntityOfPage": "https://notelacuelen.es/estafa-loteria-navidad", "dateModified": "2026-11-24", "author": {"@type": "Person", "name": "Adrián Herrera", "url": "https://notelacuelen.es/quienes-somos"}, "publisher": {"@type": "Organization", "name": "No te la cuelen", "url": "https://notelacuelen.es/"}, "image": "https://notelacuelen.es/og-estafa-loteria-navidad.jpg"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://notelacuelen.es/"}, {"@type": "ListItem", "position": 2, "name": "Guías prácticas", "item": "https://notelacuelen.es/estafas"}, {"@type": "ListItem", "position": 3, "name": "Estafas con la Lotería de Navidad: cómo evitarlas", "item": "https://notelacuelen.es/estafa-loteria-navidad"}]}</script></head><body><a class="saltar" href="#contenido">Saltar al contenido</a><header class="cab"><div class="cab-in"><a class="logo" href="/"><span class="esc" aria-hidden="true">🛡</span>No te la cuelen</a><nav class="menu" aria-label="Menú principal"><a href="/"><span class="ico" aria-hidden="true">🏠</span>Inicio</a><a href="/comprobador"><span class="ico" aria-hidden="true">🔍</span>Comprobar</a><a href="/estafas" aria-current="page"><span class="ico" aria-hidden="true">📚</span>Estafas</a><a href="/me-han-estafado-que-hacer"><span class="ico" aria-hidden="true">🆘</span>Ayuda</a><a href="/test"><span class="ico" aria-hidden="true">🧠</span>Test</a></nav><button class="letra" id="letra" type="button" aria-pressed="false">A+ Letra grande</button></div></header><main id="contenido">
-<p class="migas"><a href="/">Inicio</a> › <a href="/estafas">Todas las estafas</a></p><h1>Estafas con la Lotería de Navidad: cómo evitarlas</h1><p class="firma">Por <a href="/quienes-somos">Adrián Herrera</a>, con ayuda de IA · Actualizado el 24 de noviembre de 2026 · <a href="/quienes-somos#como-trabajamos">Cómo lo comprobamos</a></p>
+@media print{.menu,.cab .letra,.suscribe{display:none}body{padding:0}}
+/* ===== Rediseño 106 (5-dic): PC con aspecto de servicio público, sin parecer del Gobierno ===== */
+:root{--marino:#0b2545;--marino-2:#12315c;--sobre-marino:#ffffff;--sobre-marino-suave:#d4e0f2;--enlace-pie:#c6dcff;--amarillo-btn:#ffd60a;--rad:8px;--cont:1140px}
+@media (prefers-color-scheme: dark){:root{--marino:#08162b;--marino-2:#0e2442;--sobre-marino-suave:#c9d6ea;--enlace-pie:#c6dcff}}
+body{overflow-x:hidden}
+.cont{max-width:var(--cont);margin:0 auto;padding:0 20px}
+/* barra superior */
+.franja-sup{background:var(--marino);color:var(--sobre-marino-suave);font-size:15px;line-height:1.3}
+.franja-in{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap;min-height:38px;padding-top:4px;padding-bottom:4px}
+.franja-sup a{color:var(--sobre-marino);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:759px){.franja-sup .ind,.franja-sup .hor{display:none}.franja-in{justify-content:center}h1{font-size:1.7em}.hero h1{font-size:1.85em}}
+/* cabecera */
+.cab{background:var(--panel);border-bottom:1px solid var(--borde);position:relative;z-index:20}
+.cab-in{max-width:var(--cont);display:flex;align-items:center;gap:12px;padding:10px 20px}
+.logo{gap:12px;min-height:56px;font-size:inherit}
+.logo-img{flex:none;width:44px;height:44px}
+.logo-t{display:flex;flex-direction:column}.logo-n{font-weight:800;font-size:22px;line-height:1.1;color:var(--texto)}.logo-l{font-size:14px;font-weight:600;color:var(--suave);line-height:1.2;margin-top:2px}
+.menu .ico{width:24px;height:24px;font-size:inherit}
+.menu .tl{display:none}
+@media (min-width:760px){
+ .menu{gap:2px}.menu a{flex-direction:row;gap:8px;min-width:0;min-height:48px;padding:8px 12px;border-radius:var(--rad);font-size:16px}
+ .menu .tc{display:none}.menu .tl{display:inline}.menu .ico{display:none}.menu a{white-space:nowrap}
+ .menu a[aria-current=page]{background:transparent;box-shadow:inset 0 -3px 0 var(--azul);border-radius:0}
+ .menu a:hover{background:var(--azul-fondo)}
+ .letra{min-height:44px;font-size:15px;border-radius:var(--rad);margin-left:8px;white-space:nowrap}
+}
+@media (min-width:760px) and (max-width:1099px){.logo-l{display:none}.menu .tl{display:none}.menu .tc{display:inline}.menu a{padding:8px 9px;font-size:15px}}
+@media (max-width:759px){.logo-img{width:38px;height:38px}.logo-n{font-size:19px}.logo-l{font-size:13px}.cab-in{padding:6px 14px}.letra{font-size:14px;padding:6px 10px}}
+/* estructura de página */
+main{max-width:none;margin:0;padding:0}
+.pag{max-width:var(--cont);margin:0 auto;padding:8px 20px 40px}
+.pag>main{max-width:760px;margin:0 auto}
+@media (min-width:1024px){
+ .pag.dos{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;align-items:start}
+ .pag.dos>main{max-width:760px;margin:0}
+ .lateral{position:sticky;top:20px;display:grid;gap:16px;margin-top:28px}
+}
+@media (max-width:1023px){.lateral{display:none}}
+.lat-caja{background:var(--panel);border:1px solid var(--borde);border-top:4px solid var(--azul);border-radius:var(--rad);padding:16px 18px}
+.lat-caja h2{display:flex;align-items:center;gap:8px;font-size:19px;margin:0 0 8px}.lat-caja h2 .ico{width:22px;height:22px;flex:none}
+.lat-caja p{font-size:16px;line-height:1.5;color:var(--suave);margin:0 0 12px}
+.lat-caja .cta{min-height:48px;padding:10px 14px;font-size:16px;margin-top:8px}
+.lat-ind ol{margin:0;padding-left:1.3em;font-size:16px;line-height:1.45}.lat-ind li{margin:6px 0}.lat-ind{border-top-color:var(--borde-fuerte)}
+.lat-urg-breve{display:flex;gap:10px;align-items:flex-start;margin:0;padding:12px 14px;border-left:4px solid var(--rojo);background:var(--rojo-fondo);border-radius:var(--rad);font-size:16px;line-height:1.45}
+.lat-urg-breve .ico{width:22px;height:22px;flex:none;color:var(--rojo);margin-top:1px}
+.pasos{list-style:none;counter-reset:paso;padding:0;margin:14px 0}.pasos li{counter-increment:paso;position:relative;padding:4px 0 4px 54px;margin:0 0 16px;min-height:40px}
+.pasos li::before{content:counter(paso);position:absolute;left:0;top:2px;width:38px;height:38px;border-radius:50%;background:var(--azul);color:var(--azul-texto);font-weight:800;display:flex;align-items:center;justify-content:center}
+.sigue{margin:32px 0 0}.sigue h2{margin-bottom:8px}
+.producto{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--borde);border-left:5px solid var(--azul);border-radius:var(--rad);padding:14px 18px;margin:18px 0;color:var(--texto);text-decoration:none}
+.producto .ico{width:28px;height:28px;flex:none;color:var(--azul);margin-top:2px}.producto b{display:block}.producto small{display:block;color:var(--suave);font-size:16px;line-height:1.4;margin-top:2px}a.producto:hover{border-color:var(--azul)}
+.hero .tel-hero{margin:22px 0 0;color:var(--sobre-marino-suave)}.hero .tel-hero a{color:var(--sobre-marino);font-weight:700}
+.hero .tel-hero .ico{width:22px;height:22px;vertical-align:-5px;margin-right:6px;color:var(--amarillo-btn)}
+/* componentes con aspecto más sobrio */
+h1{font-size:2.05em;line-height:1.15;letter-spacing:-.01em}h2{font-size:1.35em}
+.cta{border-radius:var(--rad)}.cta .ico{width:22px;height:22px;flex:none}
+.lista a,.indice,.caja,.suscribe,.boton,.buscar{border-radius:var(--rad)}
+.regla{border-radius:var(--rad);border:1px solid var(--borde);border-left:5px solid var(--verde);background:var(--panel);padding:8px 20px}
+.regla li{display:flex;align-items:flex-start;gap:10px}
+.rg{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;margin-top:1px}
+.rg .ico{width:18px;height:18px;stroke-width:3}
+.rg.bien{background:#dcefe2;color:#14592a}.rg.mal{background:#f8dcd9;color:#8c1d16}.rg.info{background:var(--azul-fondo);color:var(--azul)}
+@media (prefers-color-scheme: dark){.rg.bien{background:#173b22;color:#9fe3b2}.rg.mal{background:#47201c;color:#ffc4bd}}
+.socorro{border-radius:var(--rad);border:1px solid var(--rojo);border-left:5px solid var(--rojo)}
+.caja{border-left:5px solid var(--azul)}
+.marca{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--azul)}
+.firma{border-bottom:1px solid var(--borde);padding-bottom:14px}
+.suscribe{border:1px solid var(--borde);border-top:4px solid var(--azul)}
+/* pie */
+footer.pie-web{background:var(--marino);color:var(--sobre-marino-suave);font-size:16px;line-height:1.55;margin:0;padding:40px 0 28px;border:0}
+.pie-web a{color:var(--enlace-pie)}
+.pie-cols{display:grid;gap:24px 36px}
+@media (min-width:760px){.pie-cols{grid-template-columns:1.5fr 1fr 1fr 1fr}}
+.pie-web h2{color:var(--sobre-marino);font-size:17px;margin:4px 0 10px}
+.pie-web ul{list-style:none;padding:0;margin:0}.pie-web li{margin:0}.pie-web li a{display:inline-flex;align-items:center;min-height:40px}
+.pie-marca{display:flex;align-items:center;gap:10px;color:var(--sobre-marino);font-size:19px;margin:0 0 10px}.pie-marca .logo-img{width:36px;height:36px}
+.pie-legal{border-top:1px solid rgba(255,255,255,.18);margin:28px 0 0;padding-top:16px;font-size:15px}
+/* portada en franjas */
+.banda{padding:44px 0}.banda.gris{background:var(--fondo)}.banda.blanca{background:var(--panel)}
+.banda h2{margin-top:0}
+.hero{background:var(--marino);color:var(--sobre-marino);padding:44px 0 48px}
+.hero .kick{color:var(--amarillo-btn);font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px}
+.hero h1{color:var(--sobre-marino);margin:0 0 12px;font-size:2.3em;max-width:22ch}
+.hero .intro{color:var(--sobre-marino-suave);max-width:46ch;margin:0 0 24px}
+.hero .botones{margin:0}
+@media (min-width:1024px){.hero .botones{grid-template-columns:repeat(4,1fr)}.hero .boton{flex-direction:column;align-items:flex-start;min-height:176px}}
+.hero .boton{border:2px solid transparent;background:#fff;color:#111418}.hero .boton small{color:#3d4451}
+.hero .boton .ico{width:34px;height:34px;color:var(--azul)}
+.hero .boton.prin{background:var(--amarillo-btn);color:#111418}.hero .boton.prin small{color:#2b2f36}.hero .boton.prin .ico{color:#111418}
+.hero .boton.urg{background:#fdeceb;border-color:#fdeceb}.hero .boton.urg .ico{color:#b3261e}
+.hero .boton:hover{border-color:var(--amarillo-btn)}
+.tel017{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.tel017 p{margin:0;flex:1 1 420px;font-size:1.05em}.tel017 .ico{width:28px;height:28px;color:var(--azul);vertical-align:-6px;margin-right:6px}
+.banda.azul{background:var(--azul-fondo)}
+.rejilla{display:grid;gap:16px}
+@media (min-width:760px){.rejilla.r3{grid-template-columns:repeat(3,1fr)}.rejilla.r2{grid-template-columns:repeat(2,1fr)}}
+.tarjeta{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--borde);border-radius:var(--rad);padding:20px;color:var(--texto);text-decoration:none}
+a.tarjeta:hover{border-color:var(--azul);box-shadow:0 2px 10px rgba(10,75,179,.12)}
+.tarjeta .ico{width:30px;height:30px;color:var(--azul)}
+.tarjeta b{font-size:1.08em;line-height:1.3}.tarjeta span{color:var(--suave);font-size:17px;line-height:1.45}
+.tarjeta .mas{margin-top:auto;color:var(--enlace);font-weight:700;font-size:16px}
+.paso{border-top:4px solid var(--verde)}.paso .ico{color:var(--verde)}
+.confianza .tarjeta{border:0;background:transparent;padding:4px 0}
+.ver-todas{margin:18px 0 0;font-weight:700}
+@media print{.franja-sup,.lateral,footer.pie-web{display:none}}
+</style><script>try{if(localStorage.getItem("letra")==="1")document.documentElement.classList.add("grande")}catch(e){}</script><script data-goatcounter="https://notelacuelen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Estafas con la Lotería de Navidad: cómo evitarlas", "description": "Cómo reconocer falsas alertas de premios, comprar un décimo con seguridad y comprobar dónde se cobra y cómo tributa un premio de Navidad.", "inLanguage": "es-ES", "mainEntityOfPage": "https://notelacuelen.es/estafa-loteria-navidad", "dateModified": "2026-11-24", "author": {"@type": "Person", "name": "Adrián Herrera", "jobTitle": "Criminólogo", "url": "https://notelacuelen.es/quienes-somos"}, "publisher": {"@type": "Organization", "name": "No te la cuelen", "url": "https://notelacuelen.es/"}, "image": "https://notelacuelen.es/og-estafa-loteria-navidad.jpg"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://notelacuelen.es/"}, {"@type": "ListItem", "position": 2, "name": "Guías prácticas", "item": "https://notelacuelen.es/estafas"}, {"@type": "ListItem", "position": 3, "name": "Estafas con la Lotería de Navidad: cómo evitarlas", "item": "https://notelacuelen.es/estafa-loteria-navidad"}]}</script></head><body><a class="saltar" href="#contenido">Saltar al contenido</a><div class="franja-sup"><div class="cont franja-in"><span class="ind">Web independiente de divulgación · Gratis y sin registro</span><span class="b017">¿Te ha pasado? <a href="tel:017"><strong>Llama gratis al 017</strong></a><span class="hor"> · de 8:00 a 23:00</span></span></div></div><header class="cab"><div class="cont cab-in"><a class="logo" href="/"><svg class="logo-img" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#0a4bb3"/><circle cx="20" cy="20" r="13.2" fill="#fff" stroke="#e5483b" stroke-width="3.4"/><g fill="none" stroke="#0b2545" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="21.6" cy="11.6" r="1.7"/><path d="M21.6 13.4v8.4a4.6 4.6 0 0 1-9.2 0v-1.4"/><path d="M12.4 20.4l-1.9 2"/></g><path d="M10.7 10.7l18.6 18.6" stroke="#e5483b" stroke-width="3.4" stroke-linecap="round"/></svg><span class="logo-t"><span class="logo-n">No te la cuelen</span><span class="logo-l">Prevención de estafas en España</span></span></a><nav class="menu" aria-label="Menú principal"><a href="/"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span class="tl">Inicio</span><span class="tc">Inicio</span></a><a href="/comprobador"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg><span class="tl">Comprobar un mensaje</span><span class="tc">Comprobar</span></a><a href="/estafas" aria-current="page"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg><span class="tl">Todas las estafas</span><span class="tc">Estafas</span></a><a href="/me-han-estafado-que-hacer"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><span class="tl">Me han estafado</span><span class="tc">Ayuda</span></a><a href="/test"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 13l2 2 4-4"/></svg><span class="tl">Test</span><span class="tc">Test</span></a></nav><button class="letra" id="letra" type="button" aria-pressed="false">A+ Letra grande</button></div></header><div class="pag dos"><main id="contenido">
+<p class="migas"><a href="/">Inicio</a> › <a href="/estafas">Todas las estafas</a></p><h1>Estafas con la Lotería de Navidad: cómo evitarlas</h1><p class="firma">Por <a href="/quienes-somos">Adrián Herrera</a>, criminólogo, con ayuda de IA · Actualizado el 24 de noviembre de 2026 · <a href="/quienes-somos#como-trabajamos">Cómo trabajamos</a></p>
 <p>En diciembre aumentan las consultas sobre estafas de la Lotería de Navidad, la Lotería Nacional y el Gordo. Una de las más comunes empieza con un aviso de que tu décimo ha salido premiado. El mensaje parece oficial, pero busca que pagues una tasa o entregues datos bancarios. También hay engaños al comprar por internet o a particulares. Aquí tienes las señales de alerta y cómo se cobra un premio de verdad.</p>
 <nav class="indice" aria-label="En este artículo"><strong>En este artículo:</strong><ul><li><a href="#como-funciona-la-estafa-del-decimo-premiado">¿Cómo funciona la estafa del décimo premiado?</a></li><li><a href="#como-comprar-un-decimo-de-navidad-sin-caer-en-una-web-falsa">¿Cómo comprar un décimo de Navidad sin caer en una web falsa?</a></li><li><a href="#es-seguro-comprar-decimos-por-wallapop-o-redes-sociales">¿Es seguro comprar décimos por Wallapop o redes sociales?</a></li><li><a href="#como-se-cobra-de-verdad-un-premio-de-la-loteria-de-navidad">¿Cómo se cobra de verdad un premio de la Lotería de Navidad?</a></li><li><a href="#hay-que-pagar-una-tasa-para-cobrar-el-gordo">¿Hay que pagar una tasa para cobrar el Gordo?</a></li><li><a href="#que-hacer-si-has-caido-en-una-estafa-de-loteria">¿Qué hacer si has caído en una estafa de lotería?</a></li></ul></nav>
 <h2 id="como-funciona-la-estafa-del-decimo-premiado">¿Cómo funciona la estafa del décimo premiado?</h2>
@@ -88,8 +192,6 @@ footer a{color:var(--suave)}
 <h2 id="que-hacer-si-has-caido-en-una-estafa-de-loteria">¿Qué hacer si has caído en una estafa de lotería?</h2>
 <p>Si has enviado dinero o datos bancarios, contacta cuanto antes con tu banco por un canal oficial y cuéntale qué has compartido. Pide que revise la operación y te indique cómo proteger la cuenta o la tarjeta. Guarda los mensajes, correos, capturas, datos del vendedor y justificantes de pago.</p>
 <p>Después, denuncia los hechos ante la Policía Nacional o la Guardia Civil y aporta las pruebas disponibles. Si solo has recibido el mensaje, no respondas ni pulses el enlace; puedes borrarlo. Si necesitas orientación, el 017 de INCIBE es gratuito y confidencial, y atiende todos los días de 8:00 a 23:00.</p>
-<h2 id="para-dejarlo-hecho">Para dejarlo hecho</h2>
-<p>Empieza por la <a href="https://payhip.com/b/OPqoG">guía gratuita</a>. Si quieres un material más completo para organizar la prevención en casa, puedes consultar <a href="https://payhip.com/b/Xfl3g">Blindaje familiar, por 5 €</a>.</p>
 <h2 id="fuentes">Fuentes</h2>
 <ul>
 <li>SELAE, aviso sobre estafas por suplantación de identidad: https://www.loteriasyapuestas.es/es/aviso-sobre-estafas-por-suplantacion-de-identidad-de-loterias-y-apuestas-del-estado</li>
@@ -99,9 +201,26 @@ footer a{color:var(--suave)}
 <li>INCIBE, línea de ayuda en ciberseguridad: https://www.incibe.es/linea-de-ayuda-en-ciberseguridad</li>
 <li>Policía Nacional, denuncias: https://www.policia.es/_es/denuncias.php</li>
 <li>Guardia Civil, denuncias: https://web.guardiacivil.es/es/tramites/denuncias/</li>
-</ul><h2>Más guías prácticas</h2><ul class="lista"><li><a href="/estafa-luz-gas-llamada">Llamadas falsas de luz o gas: cómo reconocerlas</a></li><li><a href="/estafa-oferta-trabajo-whatsapp">Estafa de trabajo por WhatsApp: señales y cómo actuar</a></li><li><a href="/estafa-paypal">Estafa PayPal: correos, SMS y pagos entre amigos</a></li><li><a href="/estafa-vinted">Estafas en Vinted: cómo reconocerlas y evitarlas</a></li><li><a href="/estafa-wallapop">Estafas en Wallapop: cómo detectarlas y evitarlas</a></li><li><a href="/estafas-personas-mayores">Estafas a personas mayores: señales y cómo protegerse</a></li></ul><div class="ctas"><a class="cta" href="https://payhip.com/b/OPqoG">📘 Guía gratis: las 10 estafas más comunes en España</a><a class="cta sec" href="https://payhip.com/b/Xfl3g">🛡 Blindaje familiar · 5 € · checklist y ficha de emergencia</a><a class="cta sec" href="/libro">📕 El libro «Que no te la cuelen» · Kindle · 4,99 €</a><a class="cta sec" href="/test">🧠 Test rápido: ¿sabes distinguirlas?</a></div>
-<section class="suscribe" id="email"><h2>📩 Recibe gratis la checklist de 30 segundos + la guía de las 10 estafas</h2><p>Te mandamos la checklist «Antes de pagar, dar un código o pulsar un enlace», la guía «Las 10 estafas más comunes en España» y, de vez en cuando, avisos de las estafas nuevas que circulan. Sin spam: te das de baja con un clic.</p><script async src="https://eocampaign1.com/form/65cf0d36-e84c-11f1-bbb7-1f2c2e1b3eaf.js" data-form="65cf0d36-e84c-11f1-bbb7-1f2c2e1b3eaf"></script><p class="peq">Confirmarás la suscripción desde tu correo. El envío lo gestiona EmailOctopus, nuestro proveedor de email. <a href="/privacidad">Privacidad</a></p></section><script>(function(){var n=0,t=setInterval(function(){var i=document.querySelector("#email input[type=email],#email input[name*=mail]");if(i){i.placeholder="Tu email";clearInterval(t)}if(++n>60)clearInterval(t)},250)})()</script>
-<footer><p><strong>¿Te ha pasado?</strong> Llama a tu banco, denuncia y pide ayuda gratis en el <a href="tel:017"><strong>017</strong></a> (INCIBE), de 8:00 a 23:00 todos los días.</p>
-<nav class="pie" aria-label="Más páginas"><a href="/estafas">Todas las estafas</a><a href="/herramientas">Herramientas</a><a href="/libro">El libro</a><a href="/insertar">Ponlo en tu web</a><a href="https://www.youtube.com/@notelacuelen_es">Vídeos en YouTube</a><a href="/quienes-somos">Quiénes somos</a><a href="/privacidad">Privacidad</a></nav>
-<p>Información de prevención elaborada a partir de avisos públicos de organismos oficiales (INCIBE, Policía Nacional, Guardia Civil, Banco de España, CNMV, DGT, OCU). No es asesoramiento legal. Imágenes y voz de los vídeos generadas con IA.</p></footer>
-</main><script>(function(){var b=document.getElementById("letra");if(!b)return;var h=document.documentElement;function p(){var g=h.classList.contains("grande");b.setAttribute("aria-pressed",g);b.textContent=g?"A− Letra normal":"A+ Letra grande"}p();b.addEventListener("click",function(){var g=h.classList.toggle("grande");try{localStorage.setItem("letra",g?"1":"0")}catch(e){}p()})})()</script></body></html>
+</ul><section class="sigue"><h2 id="sigue-leyendo">Sigue leyendo</h2><ul class="lista"><li><a href="/estafa-luz-gas-llamada">Llamadas falsas de luz o gas: cómo reconocerlas</a></li><li><a href="/estafa-oferta-trabajo-whatsapp">Estafa de trabajo por WhatsApp: señales y cómo actuar</a></li><li><a href="/estafa-paypal">Estafa PayPal: correos, SMS y pagos entre amigos</a></li><li><a href="/test">Test: ¿sabrías distinguir 10 mensajes?</a></li></ul></section>
+<section class="suscribe" id="email"><h2>Recibe gratis la checklist de 30 segundos y la guía de las 10 estafas</h2><p>Te mandamos la checklist «Antes de pagar, dar un código o pulsar un enlace», la guía «Las 10 estafas más comunes en España» y, de vez en cuando, avisos de las estafas nuevas que circulan. Sin spam: te das de baja con un clic.</p><div id="eo-hueco"></div><button class="cta" type="button" id="eo-cargar">Quiero la checklist gratis</button><p class="peq">Al pulsar se abre el formulario de EmailOctopus, nuestro proveedor de email, que usa reCAPTCHA de Google para frenar el spam. Confirmarás la suscripción desde tu correo. <a href="/privacidad">Privacidad</a></p></section><script>(function(){var b=document.getElementById("eo-cargar"),h=document.getElementById("eo-hueco");if(!b||!h)return;b.addEventListener("click",function(){var s=document.createElement("script");s.async=true;s.src="https://eocampaign1.com/form/65cf0d36-e84c-11f1-bbb7-1f2c2e1b3eaf.js";s.setAttribute("data-form","65cf0d36-e84c-11f1-bbb7-1f2c2e1b3eaf");h.appendChild(s);b.remove();var n=0,t=setInterval(function(){var i=document.querySelector("#email input[type=email],#email input[name*=mail]");if(i){i.placeholder="Tu email";i.focus();clearInterval(t)}if(++n>80)clearInterval(t)},250)})})();</script>
+</main><aside class="lateral" aria-label="Ayuda rápida"><nav class="lat-caja lat-ind" aria-label="En esta página"><h2>En esta página</h2><ol><li><a href="#como-funciona-la-estafa-del-decimo-premiado">¿Cómo funciona la estafa del décimo premiado?</a></li><li><a href="#como-comprar-un-decimo-de-navidad-sin-caer-en-una-web-falsa">¿Cómo comprar un décimo de Navidad sin caer en una web falsa?</a></li><li><a href="#es-seguro-comprar-decimos-por-wallapop-o-redes-sociales">¿Es seguro comprar décimos por Wallapop o redes sociales?</a></li><li><a href="#como-se-cobra-de-verdad-un-premio-de-la-loteria-de-navidad">¿Cómo se cobra de verdad un premio de la Lotería de Navidad?</a></li><li><a href="#hay-que-pagar-una-tasa-para-cobrar-el-gordo">¿Hay que pagar una tasa para cobrar el Gordo?</a></li><li><a href="#que-hacer-si-has-caido-en-una-estafa-de-loteria">¿Qué hacer si has caído en una estafa de lotería?</a></li></ol></nav>
+<div class="lat-caja"><h2><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>¿Dudas con un mensaje?</h2><p>Pégalo y mira qué señales de estafa tiene. Se analiza en tu dispositivo: no se envía a ningún sitio.</p>
+<a class="cta" href="/comprobador">Comprobar un mensaje</a></div>
+<p class="lat-urg-breve"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4"/><path d="M12 17.5v.01"/></svg><span><strong>¿Te acaba de pasar?</strong> <a href="/me-han-estafado-que-hacer">Qué hacer ahora</a> o llama gratis al <a href="tel:017">017</a>.</span></p>
+</aside></div>
+<footer class="pie-web"><div class="cont">
+<div class="pie-cols">
+<div><p class="pie-marca"><svg class="logo-img" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#0a4bb3"/><circle cx="20" cy="20" r="13.2" fill="#fff" stroke="#e5483b" stroke-width="3.4"/><g fill="none" stroke="#0b2545" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="21.6" cy="11.6" r="1.7"/><path d="M21.6 13.4v8.4a4.6 4.6 0 0 1-9.2 0v-1.4"/><path d="M12.4 20.4l-1.9 2"/></g><path d="M10.7 10.7l18.6 18.6" stroke="#e5483b" stroke-width="3.4" stroke-linecap="round"/></svg><strong>No te la cuelen</strong></p>
+<p>Web independiente y gratuita de divulgación contra las estafas en España. <strong>No somos un organismo oficial</strong>: explicamos y enlazamos los avisos públicos de INCIBE, la Policía Nacional, la Guardia Civil, el Banco de España y otros organismos.</p></div>
+<div><h2>Si te ha pasado</h2><ul>
+<li><a href="/me-han-estafado-que-hacer">Me han estafado: qué hago</a></li><li><a href="/me-han-estafado-lectura-facil">Lo mismo, en lectura fácil</a></li>
+<li><a href="tel:017">017 de INCIBE: gratis, de 8:00 a 23:00</a></li><li><a href="/comprobador">Comprobar un mensaje</a></li></ul></div>
+<div><h2>Aprende</h2><ul>
+<li><a href="/estafas">Todas las estafas</a></li><li><a href="/test">Test: ¿sabes distinguirlas?</a></li>
+<li><a href="/para-la-nevera">Hoja para la nevera</a></li><li><a href="https://www.youtube.com/@notelacuelen_es">Vídeos en YouTube</a></li></ul></div>
+<div><h2>Sobre la web</h2><ul>
+<li><a href="/quienes-somos">Quiénes somos</a></li><li><a href="/quienes-somos#como-trabajamos">Cómo trabajamos</a></li>
+<li><a href="/insertar">Ponlo en tu web</a></li><li><a href="/herramientas">Herramientas gratis</a></li><li><a href="/privacidad">Privacidad</a></li></ul></div>
+</div>
+<p class="pie-legal">Información de prevención. No es asesoramiento legal. Textos de Adrián Herrera con ayuda de IA; imágenes y voz de los vídeos generadas con IA. Estadísticas anónimas con GoatCounter.</p>
+</div></footer><script>(function(){var b=document.getElementById("letra");if(!b)return;var h=document.documentElement;function p(){var g=h.classList.contains("grande");b.setAttribute("aria-pressed",g);b.textContent=g?"A− Letra normal":"A+ Letra grande"}p();b.addEventListener("click",function(){var g=h.classList.toggle("grande");try{localStorage.setItem("letra",g?"1":"0")}catch(e){}p()})})()</script></body></html>
