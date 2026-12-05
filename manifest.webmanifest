@@ -20,5 +20,14 @@
    "type": "image/png",
    "purpose": "any maskable"
   }
- ]
+ ],
+ "share_target": {
+  "action": "/comprobador",
+  "method": "GET",
+  "params": {
+   "title": "titulo",
+   "text": "texto",
+   "url": "enlace"
+  }
+ }
 }
