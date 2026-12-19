@@ -371,8 +371,15 @@ nueva(); pintar();
 // Formulario de EmailOctopus (24-nov): no se carga en el modo insertado (?embed=1) para no meter terceros en webs ajenas
 // 5-dic (revisión legal 108): el formulario trae reCAPTCHA de Google; se carga SOLO al pulsar el botón (art. 22.2 LSSI)
 if (!new URLSearchParams(location.search).has("embed")) {
-  const b = document.getElementById("eo-cargar"), h = document.getElementById("eo-hueco");
+  const b = document.getElementById("eo-cargar"), h = document.getElementById("eo-hueco"), z = document.getElementById("email");
+  // 19-dic (punto 2b del balance): eventos anónimos de GoatCounter, como en el resto de páginas (generar_sitio.py, EO_JS)
+  const v = {}; const g = e => { if (v[e]) return; v[e] = 1; try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: e, title: location.pathname, event: true}); } catch (x) {} };
+  if (b && h && z) {
+    z.addEventListener("submit", () => g("email-enviar"), true);
+    if (window.MutationObserver) new MutationObserver(() => { z.querySelectorAll(".emailoctopus-success-message").forEach(m => { if (m.textContent.trim()) g("email-ok"); }); }).observe(z, {subtree: true, childList: true, characterData: true});
+  }
   if (b && h) b.addEventListener("click", () => {
+    g("email-abrir");
     const sc = document.createElement("script"); sc.async = true; sc.src = "https://eocampaign1.com/form/65cf0d36-e84c-11f1-bbb7-1f2c2e1b3eaf.js";
     sc.setAttribute("data-form", "65cf0d36-e84c-11f1-bbb7-1f2c2e1b3eaf"); h.appendChild(sc); b.remove();
     let n = 0; const t = setInterval(() => { const i = document.querySelector("#email input[type=email],#email input[name*=mail]"); if (i) { i.placeholder = "Tu email"; i.focus(); clearInterval(t); } if (++n > 80) clearInterval(t); }, 250);
