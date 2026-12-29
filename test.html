@@ -341,7 +341,7 @@ function final(){
     <p class="sub">Tu resultado</p><div class="nota">${aciertos}/10</div><p>${frase}</p>
     <a class="cta" href="#email" id="ir-email">Recibe gratis en tu email la checklist de 30 segundos y la guía de las 10 estafas</a>
     <button class="sec" id="compartir">📲 Pásaselo a tu familia (con tu resultado)</button>
-    <button class="sec" id="otra">↺ Volver a empezar</button></div>`;
+    <button class="sec" id="otra">↺ Volver a empezar</button>${document.body.classList.contains("embed") ? "" : `<p><a href="/acertijos?ref=test">¿Otro reto? Resuelve un acertijo de detectives</a></p>`}</div>`;
   $("#compartir").addEventListener("click", compartir);
   if (document.body.classList.contains("embed")) { $("#ir-email").href = "https://payhip.com/b/OPqoG?ref=embed"; $("#ir-email").target = "_blank"; }
   else $("#ir-email").addEventListener("click", e => { e.preventDefault(); document.getElementById("email").scrollIntoView({behavior:"smooth", block:"center"}); setTimeout(() => { const i = document.querySelector("#email input[type=email]"); if (i) i.focus(); }, 600); });
